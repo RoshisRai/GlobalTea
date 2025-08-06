@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About | Tinjure Global Tea{% endblock title %}
+
+{% block about-active %}active{% endblock about-active %}
+
+{% block additional-header %}
+    <meta name="keywords" content="Tinjure Global Tea, Nepalese, green, black, herbal">
+    <meta name="description" content="">
+    <link rel="canonical" href="https://tinjureorganictea.com/about/">
+    <meta name="og:title" content="About Us | Tinjure Global Tea" />
+    <meta name="og:description" content="" />
+    <meta name="og:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+    <meta name='og:type' content="website">
+    <meta name='og:site_name' content="Tinjure Global Tea">
+    <meta name='og:url' content="https://tinjureorganictea.com/about/">
+    <meta name="twitter:title" content="About Us | Tinjure Global Tea" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+{% endblock additional-header %}
+
+{% block content %}
+    <!-- Page Content -->
+    <div class="page-heading header-text">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h1>About Us</h1>
+            <span>We have over 20 years of experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="more-info about-info" style="padding-top: 0;">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="more-info-content">
+              <div class="row">
+                <div class="col-md-6 align-self-center">
+                  <div class="right-content">
+                    <span>Our speciality on tea</span>
+                    <h2>Get to know <em>About Us</em></h2>
+                    <p>Founded in 2003, we have always aimed to provide a great quality product at a reasonable price.. Our mission was—and is—to see these teas steaming in the cups of men, women and children everywhere, and to emphasize a Sip by Sip Rather Than Gulp by Gulp® lifestyle.</p>
+                    <!-- <a href="" class="filled-button">Read More</a> -->
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="left-image">
+                    <img src="{% static 'img/teawoman.jpg' %}" alt="" style="height: 100%;">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--about-history start-->
+		<div class="about-history">
+			<div class="container">
+				<div class="about-history-content">
+
+                    <div class="row" style="display: flex; justify-content: space-between;">
+
+						<div class="col-md-5 col-sm-12">
+							<div class="single-about-history">
+								<div class="about-history-img" style="box-shadow: 3px 2px 10px #ccc;">
+									<img src="{% static 'img/teabamboo.jpg' %}" alt="about">
+								</div><!--/.about-history-img-->
+							</div><!--/.single-about-history-->
+						</div><!--/.col-->
+
+						<div class="col-md-6 col-sm-12">
+							<div class="single-about-history">
+								<div class="about-history-txt">
+									<h2>our history</h2>
+									<p>
+										Tinjure GLobal Tea has continued inspiring people to live healthier, longer lives. Lipton is working with the Association to help raise awareness on the impact of diet and lifestyle on heart health, including the benefits of drinking unsweetened brewed tea.
+                  </p>
+                  <p>
+                    We go to great lengths to make tea properly - from tasting 1000s of teas a day, to thinking about the water you'll brew it with at home. We've built close relationships with brilliant tea gardens which share our love of fairness, flavour and quality, and we trade in a way that respects people and planet. Why? Because it makes a proper difference.
+									</p>
+								</div><!--/.about-history-txt-->
+							</div><!--/.single-about-history-->
+						</div><!--/.col-->
+
+					</div><!--/.row-->
+				</div><!--/.about-history-content-->
+			</div><!--/.container-->
+
+		</div><!--/.about-history-->
+	<!--about-history end-->
+
+    <div class="fun-facts">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="left-content">
+              <span>Sustainability</span>
+              <h2>Take a little time <br><em>For Tea</em></h2>
+              <p>At Tinjure Global Tea, we are committed to ensuring a better life for our farmers, better tea for you and a better environment for everyone.
+              <br><br>We bring you a warm and comforting world with every cup of our finest blends. We strive towards creating not merely the perfect brew but also a sustainable environment and better lives for our farmers.</p>
+              <a href="" class="filled-button">Read More</a>
+            </div>
+          </div>
+          <div class="col-md-6 align-self-center">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">55</div>+</div>
+                  <!-- <div class="count-digit">945</div> -->
+                  <div class="count-title">VARIETIES OF TEA</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">15000</div>+</div>
+                  <div class="count-title">TOUR VISITORS</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">540000</div>+</div>
+                  <div class="count-title">CUPS OF TEA PER YEAR</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">815</div></div>
+                  <div class="count-title">GREAT REVIEWS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+{% endblock content %}

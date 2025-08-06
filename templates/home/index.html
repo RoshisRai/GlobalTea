@@ -1,0 +1,433 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Tinjure Global Tea{% endblock title %}
+
+{% block additional-header %}
+    <meta name="keywords" content="Tinjure Global Tea, Nepalese, green, black, herbal">
+    <meta name="description" content="Tinjure Global Tea is a Nepalese tea producing and manufacturing company that specializes in green, black and herbal teas. Enjoy the hand-selected assortment of delicious Classic Tea offerings from Tinjure Global Tea.">
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tinjureorganictea.com/">
+    <meta name="og:title" content="Tinjure Global Tea" />
+    <meta name="og:description" content="" />
+    <meta name="og:image" content="https:/tinjureorganictea.com/static/img/tinlogo.jpg" />
+    <meta name='og:type' content="website">
+    <meta name='og:site_name' content="Tinjure Global Tea">
+    <meta name='og:url' content="https://nta.org/">
+    <meta name="twitter:title" content="Tinjure Global Tea" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+
+{% endblock additional-header %}
+
+{% block home-active %}active{% endblock home-active %}
+
+{% block content %}
+ <!-- Page Content -->
+    <!-- Banner Starts Here -->
+    <div class="main-banner header-text" id="top">
+        <div class="Modern-Slider">
+          <!-- Item -->
+          <div class="item item-1">
+            <div class="img-fill">
+                <div class="text-content">
+                  <h6>Taste The Finest</h6>
+                  <h4><b>A cup of kindness</b></h4>
+                  <p>Sip your superfoods to stay protected and hydrated
+                    Put wellness first with these delicious new flavors. Each packet contains prebiotics and is an excellent source of vitamin C.
+                  </p>
+                  <a href="{% url 'contact' %}" class="filled-button">contact us</a>
+                </div>
+            </div>
+          </div>
+          <!-- // Item -->
+          <!-- Item -->
+          <div class="item item-2">
+            <div class="img-fill">
+                <div class="text-content">
+                  <h6>Giving You The Best</h6>
+                  <h4><b>Where Everything's<br>Done Proper</b></h4>
+                  <p>Our mission is to improve people's lives by providing delicious, beneficial products while maintaining our commitment to our customers, our values and our planet.</p>
+                  <a href="{% url 'our-purpose' %}" class="filled-button">our Purpose</a>
+                </div>
+            </div>
+          </div>
+          <!-- // Item -->
+          <!-- Item -->
+          <div class="item item-3">
+            <div class="img-fill">
+                <div class="text-content">
+                  <h6>Supporting a healthy lifestyle</h6>
+                  <h4><b>Taste the World</b></h4>
+                  <p>Enjoy the hand-selected assortment of delicious Classic Tea offerings. Drinking our unsweeteness tea can help support a healty heart.</p>
+                  <a href="{% url 'about' %}" class="filled-button">learn more</a>
+                </div>
+            </div>
+          </div>
+          <!-- // Item -->
+        </div>
+    </div>
+    <!-- Banner Ends Here -->
+
+    <div class="request-form">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <h4>Request a call back right now ?</h4>
+            <span>If you have any queries and suggestions, you can contact us from here.</span>
+          </div>
+          <div class="col-md-4">
+            <a href="{% url 'contact' %}" class="border-button">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="more-info">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="more-info-content">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="left-image">
+                    <img src="{% static 'img/teacup.jpg' %}" alt="" style="height: 100%;">
+                  </div>
+                </div>
+                <div class="col-md-6 align-self-center">
+                  <div class="right-content">
+                    <span>Who we are</span>
+                    <h2>Get to know <em>About Us</em></h2>
+                    <p>Founded in 2003, we have always aimed to provide a great quality product at a reasonable price.. Our mission was—and is—to see these teas steaming in the cups of men, women and children everywhere, and to emphasize a Sip by Sip Rather Than Gulp by Gulp® lifestyle.</p>
+                    <a href="{% url 'about' %}" class="project-view">Read More</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="services">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-heading">
+              <h2><b>Our</b> <em>Collection</em></h2>
+              <span>Our collection of some finest teas Tinjure Global Tea can offer.</span>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-item">
+              <img src="{% static 'img/teagreen1.jpg' %}" alt="">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-item">
+              <img src="{% static 'img/teablack.png' %}" alt="">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-item">
+              <img src="{% static 'img/teacupabout.jpg' %}" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fun-facts">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="left-content">
+              <span>Sustainability</span>
+              <h2>Take a little time <br><em>For Tea</em></h2>
+              <p>At Tinjure Global Tea, we are committed to ensuring a better life for our farmers, better tea for you and a better environment for everyone.
+              <br><br>We bring you a warm and comforting world with every cup of our finest blends. We strive towards creating not merely the perfect brew but also a sustainable environment and better lives for our farmers.</p>
+              <a href="" class="filled-button">Read More</a>
+            </div>
+          </div>
+          <div class="col-md-6 align-self-center">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">55</div>+</div>
+                  <!-- <div class="count-digit">945</div> -->
+                  <div class="count-title">VARIETIES OF TEA</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">15000</div>+</div>
+                  <div class="count-title">TOUR VISITORS</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">540000</div>+</div>
+                  <div class="count-title">CUPS OF TEA PER YEAR</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="count-area-content">
+                  <div class="count-div"><div class="count-digit" style="display: inline;">815</div></div>
+                  <div class="count-title">GREAT REVIEWS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--project start-->
+    <section id="project"  class="project">
+        <div class="container">
+            <div class="project-details">
+                <div class="project-header text-left">
+                    <h2 style="line-height: 50px;"><b>Featured</b> <em>Teas</em></h2>
+                    <span>Some of our finesh, clear, refreshing and simple to make teas.</span>
+                </div><!--/.project-header-->
+                <div class="project-content">
+                    <div class="gallery-content">
+                        <div class="isotope">
+                            <div class="row">
+                                <div class="col-md-12 col-sm-12">
+                                    <div class="row">
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/pearlgreentea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                                                        Pearl Green Tea
+                                                    </h3>
+                                                    <!-- <p>busisness planning</p> -->
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/pearlblacktea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                        
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                                                        Pearl Black Tea
+                                                    </h3>
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/goldengreentea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                        
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                                                        Golden Green Tea
+                                                    </h3>
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/goldenblacktea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                        
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                                                        Golden Black Tea
+                                                    </h3>
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/silvergreentea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                        
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                                                        Silver Green Tea
+                                                    </h3>
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                        <div class="col-lg-4 col-md-6 col-sm-12">
+                                            <div class="item">
+                                                <img src="{% static 'img/silverblacktea.png' %}" alt="portfolio image"/>
+                                                <div class="isotope-overlay">
+                                                    <a href="project.html">
+                                                        <span class="lnr lnr-link"></span>
+                                                        
+                                                    </a>
+                                                    <h3 style="color: #fff;font-weight: 300;">
+                            Silver Black Tea
+                                                    </h3>
+                                                </div><!-- /.isotope-overlay -->
+                                            </div><!-- /.item -->
+                                        </div><!-- /.col -->
+                                    </div><!-- /.row-->
+
+                                </div><!-- /.col -->
+                            </div><!-- /.row -->
+                            
+                        </div><!--/.isotope-->
+                    </div><!--/.gallery-content-->
+                </div><!--/.project-content-->
+            </div><!--/.project-details-->
+            <!-- <div class="project-btn text-center">
+                <a href="project.html"  class="project-view">view all
+                </a>
+            </div> -->
+        </div><!--/.container-->
+
+    </section><!--/.project-->
+    <!--project end-->
+
+    <!--we-do start -->
+    <section  class="we-do">
+        <div class="container">
+            <div class="we-do-details">
+                <div class="section-header text-center">
+                    <h2><b>MAKE YOUR TEA EVERYDAY</b> <em>LUXURY</em></h2>
+                    <p>
+                        Tinjure Global Tea offers the highest quality hand-picked, full-leaf teas from the finest tea gardens and estates. From tea beginners to avid tea drinkers, our selection of rare teas, signature blends, and fun flavors in loose tea, tea sachets, and convenient tea bags are perfect for everyone. 
+                    </p>
+                </div><!--/.section-header-->
+            </div><!--/.we-do-details-->
+        </div><!--/.container-->
+
+    </section><!--/.we-do-->
+    <!--we-do end-->
+
+    <!--about-history start-->
+    <div class="about-history">
+        <div class="container">
+            <div class="about-history-content">
+                <div class="row" style="display: flex; justify-content: space-between;">
+                    <div class="col-md-6 col-sm-12">
+                        <div class="single-about-history">
+                            <div class="about-history-txt">
+                                <h2><b>How To Brew A Perfect</b> <em>Cup Of Tea</em></h2>
+                                <p>
+                                    Starting with premium quality tea and fresh cold water is essential to making a great cup of tea. (It's the oxygen in the water that opens up the tea leaf for full flavor extraction so always allow tap water to run for 30 seconds before filling tea kettle. If you prefer to use bottled water, shake the bottle to aerate (oxygenate) the water.)
+                                </p>
+                                <div class="main-timeline">
+
+                                    <div class="row">
+                                        <div class="col-md-2 col-sm-2">
+                                            <div class="experience-time">
+                                                <h3>1 <sup>st</sup></h3>
+                                            </div><!--/.experience-time-->
+                                        </div><!--/.col-->
+                                        <div class="col-md-10 col-sm-10">
+                                            <div class="timeline">
+                                                
+                                                <div class="timeline-content">
+                                                    <h4 class="title"> <span><i class="fa fa-circle-o" aria-hidden="true"></i></span></h4>
+                                                    
+                                                    <ul class="description">
+                                                        <li>When using a teapot, take the chill off the pot by rinsing it with hot water.</li>
+
+                                                    </ul>
+                                                </div><!--/.timeline-content-->
+                                            </div><!--/.timeline-->
+                                        </div><!--/.col-->
+                                    </div><!--/.row-->
+
+                                    <div class="row">
+                                        <div class="col-md-2 col-sm-2">
+                                            <div class="experience-time">
+                                                <h3>2 <sup>nd</sup></h3>
+                                            </div><!--/.experience-time-->
+                                        </div><!--/.col-->
+                                        <div class="col-md-10 col-sm-10">
+                                            <div class="timeline">
+                                                
+                                                <div class="timeline-content">
+                                                    <h4 class="title"> <span><i class="fa fa-circle-o" aria-hidden="true"></i></span></h4>
+                                                    
+                                                    <ul class="description">
+                                                        <li>For black, oolong, herb and rooibos teas, always bring water to a rolling boil then immediately pour over tea.</li>
+                                                    </ul>
+                                                </div><!--/.timeline-content-->
+                                            </div><!--/.timeline-->
+                                        </div><!--/.col-->
+                                    </div><!--/.row-->
+
+                                    <div class="row">
+                                        <div class="col-md-2 col-sm-2">
+                                            <div class="experience-time">
+                                                <h3>3 <sup>rd</sup></h3>
+                                            </div><!--/.experience-time-->
+                                        </div><!--/.col-->
+                                        <div class="col-md-10 col-sm-10">
+                                            <div class="timeline">
+                                                
+                                                <div class="timeline-content">
+                                                    <h4 class="title"> <span><i class="fa fa-circle-o" aria-hidden="true"></i></span></h4>
+                                                    
+                                                    <ul class="description">
+                                                        <li>For green and white teas, bring water just to the point where tiny bubbles begin to form then pour over tea.</li>
+
+                                                    </ul>
+                                                </div><!--/.timeline-content-->
+                                            </div><!--/.timeline-->
+                                        </div><!--/.col-->
+                                    </div><!--/.row-->
+
+                                    <div class="row">
+                                        <div class="col-md-2 col-sm-2">
+                                            <div class="experience-time">
+                                                <h3>4 <sup>th</sup></h3>
+                                            </div><!--/.experience-time-->
+                                        </div><!--/.col-->
+                                        <div class="col-md-10 col-sm-10">
+                                            <div class="timeline">
+                                                
+                                                <div class="timeline-content">
+                                                    <h4 class="title"> <span><i class="fa fa-circle-o" aria-hidden="true"></i></span></h4>
+                                                    
+                                                    <ul class="description">
+                                                        <li>All Nepal Global Tea packages list recommended brew times but as a general rule, black  is best enjoyed when steeped 2 - 4 minutes, green teas for 1 - 3 minutes, herb teas for 4 minutes, or whatever time you prefer!</li>
+                                                    </ul>
+                                                </div><!--/.timeline-content-->
+                                            </div><!--/.timeline-->
+                                        </div><!--/.col-->
+                                    </div><!--/.row-->
+                                </div><!--.main-timeline-->
+                            </div><!--/.about-history-txt-->
+                        </div><!--/.single-about-history-->
+                    </div><!--/.col-->
+
+                    <div class="col-md-6 col-sm-12">
+                        <div class="single-about-history">
+                            <div class="about-history-img">
+                                <img src="{% static 'img/brewt.png' %}" alt="about">
+                            </div><!--/.about-history-img-->
+                        </div><!--/.single-about-history-->
+                    </div><!--/.col-->
+
+                </div><!--/.row-->
+            </div><!--/.about-history-content-->
+        </div><!--/.container-->
+
+    </div><!--/.about-history-->
+    <!--about-history end-->
+
+    {% include "home/contactform.html" %}
+{% endblock content %}

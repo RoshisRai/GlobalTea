@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Our Purpose | Tinjure Global Tea{% endblock title %}
+
+{% block our-purpose-active %}active{% endblock our-purpose-active %}
+
+{% block additional-header %}
+    <meta name="keywords" content="Tinjure Global Tea, Nepalese, green, black, herbal">
+    <meta name="description" content="">
+    <link rel="canonical" href="https://tinjureorganictea.com/our-purpose/">
+    <meta name="og:title" content="Our Purpose | Tinjure Global Tea" />
+    <meta name="og:description" content="" />
+    <meta name="og:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+    <meta name='og:type' content="website">
+    <meta name='og:site_name' content="Tinjure Global Tea">
+    <meta name='og:url' content="https://tinjureorganictea.com/our-purpose/">
+    <meta name="twitter:title" content="Our Purpose | Tinjure Global Tea" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+{% endblock additional-header %}
+
+{% block content %}
+<!-- Page Content -->
+    <div class="page-heading header-text">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h1>Our Purpose</h1>
+            <span>We are over 20 years of experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--service start-->
+	<section  class="service">
+      <div class="container">
+        <div class="service-details">
+          <div class="section-header text-center">
+            <h2>Here To Revolutionalize</h2>
+            <p>
+              Did you know that drinking Unsweetened Tinjure Global Tea Green or Black tea every day can help support a healthy heart*, all while being a delicious way to hydrate? Enjoy a cup of Lipton picked at the peak of freshness.
+            </p>
+          </div><!--/.section-header-->
+          <div class="service-content-one">
+            <div class="row">
+              <div class="col-sm-6 col-xs-12">
+                <div class="service-single text-center">
+                  <div class="service-img">
+                    <img src="{% static 'img/purpose4.jpg' %}" alt="image of service" />
+                  </div><!--/.service-img-->
+                  <div class="service-txt">
+                    <h2>
+                      <a href="#">IMPROVING THE TEA INDUSTRY</a>
+                    </h2>
+                    <p>
+                      The Tinjure Global Tea also encourages farmers to grow crops and manage their estates in a more sustainable way. This is done through environmental protection, social equity and economic viability. That means helping farmers improve their education and training while creating social rights, benefits and living wages for workers and their families. By this, you're making a positive difference to the future of our farmers, their workers and the planet as a whole.
+                    </p>
+                  </div><!--/.service-txt-->
+                </div><!--/.service-single-->
+              </div><!--/.col-->
+              <div class="col-sm-6 col-xs-12">
+                <div class="service-single text-center">
+                  <div class="service-img">
+                    <img src="{% static 'img/purposebackground.jpg' %}" alt="image of service" />
+                  </div><!--/.service-img-->
+                  <div class="service-txt">
+                    <h2>
+                      <a href="#">CARING FOR THE ENVIRONMENT</a>
+                    </h2>
+                    <p>
+                      And we strongly believe in having a positive impact on the planet (while serving our customers with the tea they love).
+                      We also want to reduce - or even eliminate - the use of pesticides in farming. We encourage the use of biological alternatives, and ensure proper training, if any pesticides are used. And although trace amounts may still be found in some of our teas, we are continuously working to reduce this.
+                    </p>
+                  </div><!--/.service-txt-->
+                </div><!--/.service-single-->
+              </div><!--/.col-->
+              <div class="col-sm-6 col-xs-12">
+                <div class="service-single text-center">
+                  <div class="service-img">
+                    <img src="{% static 'img/purpose3.jpg' %}" alt="image of service" />
+                  </div><!--/.service-img-->
+                  <div class="service-txt">
+                    <h2>
+                      <a href="#">SUPPORTING CUSTOMERS, LIKE YOU</a>
+                    </h2>
+                    <p>
+                      Being sustainable is about recognizing all the places we can make a difference. So our efforts are aligned with those of international authorities, including the World Health Organization. It's just another part of our responsibility bit. But if you have any concerns, please get in touch through our contact us page - we-ll be more than happy to share more information with you. After all, we live, breathe - and drink - tea, too. Just like you. And we're grateful for all your support.  
+                    </p>
+                  </div><!--/.service-txt-->
+                </div><!--/.service-single-->
+              </div><!--/.col-->
+              <div class="col-sm-6 col-xs-12">
+                <div class="service-single text-center">
+                  <div class="service-img">
+                    <img src="{% static 'img/purpose1.jpg' %}" alt="image of service" />
+                  </div><!--/.service-img-->
+                  <div class="service-txt">
+                    <h2>
+                      <a href="#">OUR SUSTAINABILITY PROMISE</a>
+                    </h2>
+                    <p>
+                      We are committed to sustainability. The raw materials that go into making Nepal Global Tea teas will be sourced sustainably, using practices that reduce the use of pesticides and are considerate of the environment and the health, safety and livelihood of farmers. 
+                      We also work closely with our growers, traders and producers to help them reduce and eliminate the use of pesticides, setting specific goals.
+                    </p>
+                  </div><!--/.service-txt-->
+                </div><!--/.service-single-->
+              </div><!--/.col-->
+            </div><!--/.row-->
+          </div><!--/.service-content-one-->
+        </div><!--/.service-details-->
+      </div><!--/.container-->
+
+    </section><!--/.service-->
+    <!--service end-->
+
+    {% include "home/contactform.html" %}
+{% endblock content %}

@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact Us | Tinjure Global Tea{% endblock title %}
+
+{% block contact-active %}active{% endblock contact-active %}
+
+{% block additional-header %}
+    <meta name="keywords" content="Tinjure Global Tea, Nepalese, green, black, herbal">
+    <meta name="description" content="">
+    <link rel="canonical" href="https://tinjureorganictea.com/contact/">
+    <meta name="og:title" content="Contact Us | Tinjure Global Tea" />
+    <meta name="og:description" content="" />
+    <meta name="og:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+    <meta name='og:type' content="website">
+    <meta name='og:site_name' content="Tinjure Global Tea">
+    <meta name='og:url' content="https://tinjureorganictea.com/contact/">
+    <meta name="twitter:title" content="Contact Us | Tinjure Global Tea" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="https://tinjureorganictea.com/static/img/tinlogo.jpg" />
+{% endblock additional-header %}
+
+{% block content %}
+<!-- Page Content -->
+    <div class="page-heading header-text">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h1>Contact Us</h1>
+            <span>feel free to send us a message now!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-information">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="contact-item">
+              <i class="fa fa-phone"></i>
+              <h4>Phone</h4>
+              <p>Vivamus ut tellus mi. Nulla nec cursus elit</p>
+              <a href="#">+977 9800000000</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="contact-item">
+              <i class="fa fa-envelope"></i>
+              <h4>Email</h4>
+              <p>Vivamus ut tellus mi. Nulla nec cursus elit</p>
+              <a href="#">info@tinjureorganictea.com</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="contact-item">
+              <i class="fa fa-map-marker"></i>
+              <h4>Location</h4>
+              <p>Phakphokthum - 2, Ilam, Nepal</p>
+              <a href="#">View on Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div id="map">
+      <iframe src="https://maps.google.com/maps?q=Av.+Lúcio+Costa,+Rio+de+Janeiro+-+RJ,+Brazil&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="500px" frameborder="0" style="border:0" allowfullscreen></iframe>
+    </div> -->
+
+    {% include "home/contactform.html" %}
+{% endblock content %}

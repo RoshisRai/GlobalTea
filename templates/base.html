@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="TemplateMo">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="{% static 'img/tinlogo.jpg' %}" type="image/jpg">
+    <script
+      src="https://kit.fontawesome.com/655257df20.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>{% block title %}{% endblock title %}</title>
+    <!-- Bootstrap core CSS -->
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/responsiveness.css' %}">
+    {% block additional-header %}
+    {% endblock additional-header %}
+  </head>
+
+  <body>
+
+    <!-- ***** Preloader Start ***** -->
+    <div id="preloader">
+        <div class="jumper">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>  
+    <!-- ***** Preloader End ***** -->
+
+    <!-- Message Alert Start-->
+    {%if messages %}
+    {% for message in messages %}
+    <div class="alert" style="display: none;">
+        <span></span>
+        <span>{{message}}</span>
+        <span>&#10006;</span>
+    </div>
+    {% endfor %}
+    {% endif %}
+    <!-- Message Alert End-->
+
+    <!-- Header -->
+    <div class="sub-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8 col-xs-12">
+            <ul class="left-info">
+              <li><a href="#"><i class="fa fa-clock-o"></i>info@tinjureorganictea.com</a></li>
+              <li><a href="#"><i class="fa fa-phone"></i>+977 9800000000</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <ul class="right-icons">
+              <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+              <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+              <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+              <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header class="">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="{% url 'home' %}"><h2>Tinjure Global Tea</h2></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item {% block home-active %}{% endblock home-active%}">
+                <a class="nav-link" href="{% url 'home' %}">Home
+                  <span class="sr-only">(current)</span>
+                </a>
+              </li>
+              <li class="nav-item {% block about-active %}{% endblock about-active%}">
+                <a class="nav-link" href="{% url 'about' %}">About Us</a>
+              </li>  
+              <li class="nav-item {% block our-purpose-active %}{% endblock our-purpose-active%}">
+                <a class="nav-link" href="{% url 'our-purpose' %}">Our Purpose</a>
+              </li>                          
+              <li class="nav-item {% block contact-active %}{% endblock contact-active%}">
+                <a class="nav-link" href="{% url 'contact' %}">Contact Us</a>
+              </li>
+              {% if user.is_authenticated %}
+              <li class="nav-item">
+                <a class="nav-link" href="{% url 'logout' %}">Log Out</a>
+              </li>
+              {% else %}
+              {% endif %}
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    {% block content %}
+    {% endblock content %}
+
+    <!--hm-footer start-->
+    <section class="hm-footer">
+        <div class="container">
+            <div class="hm-footer-details">
+                <div class="row">
+                    <div class="col-md-4 col-sm-6 col-xs-12">
+                        <div class="hm-footer-widget">
+                            <div class="hm-foot-title ">
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <img src="{% static 'img/tinlogo.jpg' %}" alt="logo" />
+                    <!-- Tinjure Global Tea -->
+                                    </a>
+                                </div><!-- /.logo-->
+                            </div><!--/.hm-foot-title-->
+                            <div class="hm-foot-para">
+                                <p>
+                                    Lorem ipsum dolor sit amt conetur adcing elit. Sed do eiusod tempor utslr. Ut laboris nisi ut aute irure dolor in rein velit esse.
+                                </p>
+                            </div><!--/.hm-foot-para-->
+                            <div class="hm-foot-icon">
+                                <ul>
+                                    <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li><!--/li-->
+                                    <li><a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li><!--/li-->
+                                    <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li><!--/li-->
+                                    <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li><!--/li-->
+                                </ul><!--/ul-->
+                            </div><!--/.hm-foot-icon-->
+                        </div><!--/.hm-footer-widget-->
+                    </div><!--/.col-->
+                    <div class=" col-md-2 col-sm-6 col-xs-12">
+                        <div class="hm-footer-widget">
+                            <div class="hm-foot-title">
+                                <h4>Useful Links</h4>
+                            </div><!--/.hm-foot-title-->
+                            <div class="footer-menu ">	  
+                                <ul class="">
+                                    <li><a href="{% url 'home' %}" >Home</a></li>
+                                    <li><a href="{% url 'about' %}">About</a></li>
+                                    <li><a href="{% url 'our-purpose' %}">Our Purpose</a></li>
+                                    <li><a href="{% url 'contact' %}">Contact us</a></li> 
+                                    <li><a href="/admin/">Log In</a></li> 
+                                </ul>
+                            </div><!-- /.footer-menu-->
+                        </div><!--/.hm-footer-widget-->
+                    </div><!--/.col-->
+                    <div class=" col-md-3 col-sm-6 col-xs-12">
+                        <div class="hm-footer-widget">
+                            <div class="hm-para-news">
+                                <p><em>"We are like Tea, we don't know our own Strength until we're in Hot Water"</em></p>
+                                <span>-Sister Busche</span>
+                            </div><!--/.hm-para-news-->
+                        </div><!--/.hm-footer-widget-->
+                    </div><!--/.col-->
+                    <div class=" col-md-3 col-sm-6  col-xs-12">
+                        <div class="hm-footer-widget">
+                            <div class="hm-foot-title">
+                                <h4> Our Newsletter</h4>
+                            </div><!--/.hm-foot-title-->
+                            <div class="hm-foot-para">
+                                <p class="para-news">
+                                    Subscribe to our newsletter to get the latest News..
+                                </p>
+                            </div><!--/.hm-foot-para-->
+                            <div class="hm-foot-email">
+                              <form action="{% url 'submit-email' %}" method="post">
+                              {% csrf_token %}
+                                <div class="foot-email-box">
+                                    <input type="email" name="email" id="email" class="form-control" placeholder="Email Address">
+                                </div><!--/.foot-email-box-->
+                                <div class="foot-email-subscribe">
+                                    <button type="submit" >go</button>
+                                </div><!--/.foot-email-icon-->
+                              </form>
+                            </div><!--/.hm-foot-email-->
+                        </div><!--/.hm-footer-widget-->
+                    </div><!--/.col-->
+                </div><!--/.row-->
+            </div><!--/.hm-footer-details-->
+        </div><!--/.container-->
+
+    </section><!--/.hm-footer-details-->
+    <!--hm-footer end-->
+    
+    <!-- footer-copyright start -->
+    <footer class="footer-copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-7">
+                    <div class="foot-copyright pull-left">
+                        <p class="copyright-p">
+                            &copy; <span id="date"></span> All Rights Reserved.
+                            <a href="https://www.tinjureorganictea.com">Tinjure Global Tea</a>
+                        </p>
+                    </div><!--/.foot-copyright-->
+                </div><!--/.col-->
+            </div><!--/.row-->
+        </div><!-- /.container-->
+
+    </footer><!-- /.footer-copyright-->
+    <!-- footer-copyright end -->
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="{% static 'js/jquery.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+
+    <!-- Additional Scripts -->
+    <script src="{% static 'js/scripts.js' %}"></script>
+    <script src="{% static 'js/slick.js' %}"></script>
+    {% block js %}
+    {% endblock js %}
+
+    <script language = "text/Javascript"> 
+      cleared[0] = cleared[1] = cleared[2] = 0; //set a cleared flag for each field
+      function clearField(t){                   //declaring the array outside of the
+      if(! cleared[t.id]){                      // function makes it static and global
+          cleared[t.id] = 1;  // you could use true and false, but that's more typing
+          t.value='';         // with more chance of typos
+          t.style.color='#fff';
+          }
+      }
+    </script>
+    <script>
+      $(()=>{
+      setTimeout(function(){
+          $('.alert').fadeIn();
+          setTimeout(function(){
+          $('.alert').fadeOut();
+          }, 2200);
+      }, 1000);
+      $('.alert span:last-child').on('click',function(){
+          $(this).parent().fadeOut();
+          })
+      })
+    </script>
+    <script>
+      let getDate = new Date()
+      let dateSpan = document.getElementById('date')
+      dateSpan.innerHTML = getDate.getFullYear()
+    </script>
+  </body>
+</html>
